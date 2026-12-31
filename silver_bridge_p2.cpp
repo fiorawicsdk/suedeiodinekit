@@ -32,3 +32,9 @@ void cells_in_range_spreadsheet() {
     }
     (void)cells.size();
 }
+
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}

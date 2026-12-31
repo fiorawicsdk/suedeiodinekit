@@ -37,3 +37,14 @@ void simulate_deque_operations() {
     int result = removed_sum * 10000 + layout;
     (void)result;
 }
+
+void reflect_point_across_y_axis() {
+    int px = -6, py = 9;
+    int mirrored_x = -px;
+    int mirrored_y = py;
+    int distance_to_axis = px < 0 ? -px : px;
+    int separation = mirrored_x - px;
+    separation = separation < 0 ? -separation : separation;
+    int result = separation + distance_to_axis + mirrored_y;
+    (void)result;
+}

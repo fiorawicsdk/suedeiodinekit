@@ -10,6 +10,8 @@ int main() {
     pancake_sort_flips();
     simulate_deque_operations();
     cells_in_range_spreadsheet();
+    reflect_point_across_y_axis();
+    text_length();
     calm_signal();
     subtle_thorn();
     cobalt_kite();
