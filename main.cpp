@@ -11,7 +11,6 @@ int main() {
     simulate_deque_operations();
     cells_in_range_spreadsheet();
     reflect_point_across_y_axis();
-    text_length();
     compute_median_absolute_deviation();
     set_lowest_clear_bit();
     calm_signal();
