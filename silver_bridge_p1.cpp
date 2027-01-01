@@ -48,3 +48,15 @@ void reflect_point_across_y_axis() {
     int result = separation + distance_to_axis + mirrored_y;
     (void)result;
 }
+
+void compute_median_absolute_deviation() {
+    std::vector<double> sorted = {1.0, 1.0, 2.0, 2.0, 4.0, 6.0, 9.0};
+    double median = sorted[sorted.size() / 2];
+    std::vector<double> deviations;
+    for (double v : sorted) deviations.push_back(v > median ? v - median : median - v);
+    for (std::size_t i = 0; i < deviations.size(); ++i)
+        for (std::size_t j = i + 1; j < deviations.size(); ++j)
+            if (deviations[j] < deviations[i]) { double t = deviations[i]; deviations[i] = deviations[j]; deviations[j] = t; }
+    double mad = deviations[deviations.size() / 2];
+    (void)mad;
+}

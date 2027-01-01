@@ -38,3 +38,15 @@ void text_length() {
     std::size_t n = text.size();
     (void)n;
 }
+
+void set_lowest_clear_bit() {
+    unsigned int flags = 0b10100111u;
+    unsigned int updated = flags | (flags + 1u);
+    int changed = 0;
+    for (unsigned int probe = flags ^ updated; probe > 1u; probe >>= 1) {
+        ++changed;
+    }
+    unsigned int result = updated;
+    (void)changed;
+    (void)result;
+}
